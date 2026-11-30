@@ -103,7 +103,7 @@
     }
 
     @if (successMessage()) {
-      <div class="fixed bottom-6 right-7 z-[70] rounded-xl bg-emerald-700 px-5 py-3 text-white shadow-xl" role="status" aria-live="polite">{{ successMessage() }}</div>
+      <div class="fixed left-1/2 top-20 transform -translate-x-1/2 rounded-xl bg-emerald-700 px-5 py-3 text-white shadow-xl" role="status" aria-live="polite">{{ successMessage() }}</div>
     }
     @if (permissionError()) {
       <div class="mb-3 rounded-xl bg-red-50 px-4 py-3 text-sm text-red-700" role="alert">{{ permissionError() }}</div>
@@ -111,7 +111,7 @@
     @if (loadError()) {
       <div class="p-10 text-center text-red-700" role="alert">
         {{ loadError() }}
-        <button type="button" (click)="loadCourses()">Retry</button>
+        <button type="button" class="shrink-0 font-semibold underline" (click)="loadCourses()">Retry</button>
       </div>
     }
 
